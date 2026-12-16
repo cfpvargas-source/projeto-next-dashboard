@@ -2268,5 +2268,15 @@
     "SEM PRAZO DEFINIDO": 85,
     "CANCELADO": 93,
     "PAUSADO": 32
+  },
+  {
+    "date": "2026-12-16",
+    "total": 1055,
+    "CONCLUÍDO": 582,
+    "EM PROGRESSO": 167,
+    "EM ATRASO": 90,
+    "SEM PRAZO DEFINIDO": 92,
+    "CANCELADO": 93,
+    "PAUSADO": 31
   }
 ]
